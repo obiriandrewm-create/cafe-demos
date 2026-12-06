@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F5EDDE"><title>Eco Cafe — sample site</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Darker+Grotesque:wght@600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F5EDDE;--surface:#FDF8F0;--sunken:#EADEC9;--ink:#1F1511;--ink2:#6B5546;--ink3:#8A7565;--leaf:#435C36;--hair:rgba(31,21,17,.14);--hair2:rgba(31,21,17,.3);--display:"Darker Grotesque",system-ui,sans-serif;--ui:"Archivo",system-ui,sans-serif;--mono:"DM Mono",ui-monospace,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.5 var(--ui);-webkit-font-smoothing:antialiased}
+.wrap{max-width:520px;margin:0 auto;padding:20px 18px 40px}
+header{display:flex;align-items:center;justify-content:space-between;padding:4px 0 18px}
+.brand{display:flex;align-items:center;gap:10px}.mark{width:34px;height:34px;border-radius:999px;background:var(--sunken);display:grid;place-items:center}
+.brand b{font:600 13px/1 var(--ui);letter-spacing:.02em;text-transform:uppercase}
+.demo{font:500 10px/1 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--ink2);border:1px solid var(--hair2);border-radius:999px;padding:6px 9px}
+h1{font:700 clamp(38px,11vw,54px)/.92 var(--display);letter-spacing:-.015em;margin:6px 0 10px}
+.sub{color:var(--ink2);margin:0 0 16px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{display:inline-flex;align-items:center;gap:6px;font:500 12px/1 var(--mono);padding:8px 11px;border-radius:999px;border:1px solid var(--hair);background:var(--surface)}
+.chip.open{background:var(--leaf);border-color:var(--leaf);color:var(--surface)}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 26px}
+a.btn{display:flex;align-items:center;justify-content:center;font:600 14px/1 var(--ui);padding:15px 12px;border-radius:999px;text-decoration:none}
+.primary{background:var(--ink);color:var(--surface)}.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--hair2)}
+section{border-top:1px solid var(--hair);padding:20px 0}h2{font:600 21px/1.08 var(--display);margin:0 0 4px}
+.note{font:400 12px/1.4 var(--ui);color:var(--ink3);margin:0 0 14px}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--hair)}.row:last-child{border-bottom:0}
+.n{font:600 15px/1.2 var(--ui)}.d{color:var(--ink2);font-size:13px;margin-top:2px}.p{font:500 15px/1 var(--mono);white-space:nowrap}
+.mapcard{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--surface);border:1px solid var(--hair);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.mapcard small{display:block;color:var(--ink2);font-size:12px;margin-top:2px}
+footer{padding-top:22px;color:var(--ink3);font-size:11px;line-height:1.5}footer a{color:var(--ink2)}
+</style></head><body><div class="wrap">
+<header><div class="brand"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F1511" stroke-width="1.5" stroke-linecap="round"><path d="M4 9h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V9Z"/><path d="M16 10h2.5a2.5 2.5 0 0 1 0 5H16"/><path d="M7 4.5v2M11 4.5v2"/></svg></span><b>Eco Cafe</b></div>
+<span class="demo">Sample site</span></header>
+<h1>Eco Cafe,<br>in the city.</h1>
+<p class="sub">Coffee, a place to sit, and a WhatsApp away — on Mama Ngina Street.</p>
+<div class="chips"><span class="chip open">● Open daily</span><span class="chip">Nairobi</span></div>
+<div class="cta"><a class="btn primary" href="https://wa.me/254716889988?text=Hi Eco Cafe — are you open today?">WhatsApp</a>
+<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Eco Cafe Mama Ngina Street Nairobi">Directions</a></div>
+<section><h2>Menu</h2><p class="note">Sample menu — your items and prices go here.</p>
+<div class="row"><div><div class="n">Espresso</div><div class="d">double, house blend</div></div><div class="p">180</div></div>
+<div class="row"><div><div class="n">Cappuccino</div><div class="d">whole or oat milk</div></div><div class="p">280</div></div>
+<div class="row"><div><div class="n">Flat white</div><div class="d">two shots</div></div><div class="p">300</div></div>
+<div class="row"><div><div class="n">Chai</div><div class="d">spiced, house-made</div></div><div class="p">150</div></div>
+<div class="row"><div><div class="n">Croissant</div><div class="d">baked this morning</div></div><div class="p">250</div></div></section>
+<section><h2>Find us</h2><a class="mapcard" href="https://www.google.com/maps/search/?api=1&query=Eco Cafe Mama Ngina Street Nairobi"><span><b>Mama Ngina Street</b><small>Nairobi · call +254 716 889988</small></span><span>→</span></a></section>
+<footer>Sample page built as a demonstration. Menu items and prices are placeholders; not affiliated with Eco Cafe. Map data © OpenStreetMap contributors.</footer>
+</div></body></html>

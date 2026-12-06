@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Infusion Coffee</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Darker+Grotesque:wght@600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F5EDDE;--surface:#FDF8F0;--ink:#1F1511;--ink2:#6B5546;--ink3:#8A7565;--accent:#8A6A2F;--leaf:#435C36;--hair:rgba(31,21,17,.14);--hair2:rgba(31,21,17,.3);--display:"Darker Grotesque",system-ui,sans-serif;--ui:"Archivo",system-ui,sans-serif;--mono:"DM Mono",ui-monospace,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.5 var(--ui)}
+.wrap{max-width:520px;margin:0 auto;padding:20px 18px 40px}
+header{display:flex;justify-content:space-between;align-items:center;padding:4px 0 18px}
+.brand b{font:600 13px/1 var(--ui);letter-spacing:.02em;text-transform:uppercase}
+h1{font:700 clamp(38px,11vw,54px)/.92 var(--display);letter-spacing:-.015em;margin:6px 0 10px}
+.sub{color:var(--ink2);margin:0 0 16px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{font:500 12px/1 var(--mono);padding:8px 11px;border-radius:999px;border:1px solid var(--hair);background:var(--surface)}
+.chip.open{background:var(--leaf);border-color:var(--leaf);color:var(--surface)}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 26px}
+a.btn{display:flex;align-items:center;justify-content:center;font:600 14px/1 var(--ui);padding:15px 12px;border-radius:999px;text-decoration:none}
+.primary{background:var(--ink);color:var(--surface)}.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--hair2)}
+section{border-top:1px solid var(--hair);padding:20px 0}h2{font:600 21px/1.08 var(--display);margin:0 0 4px}
+.note{font:400 12px/1.4 var(--ui);color:var(--ink3);margin:0 0 14px}
+.row{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--hair)}
+.row:last-child{border-bottom:0}.n{font:600 15px/1.2 var(--ui)}.d{color:var(--ink2);font-size:13px;margin-top:2px}
+.p{font:500 15px/1 var(--mono)}.hours{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--hair);font-size:14px}
+.hours:last-child{border-bottom:0}.hours span:last-child{font-family:var(--mono)}
+footer{padding-top:22px;color:var(--ink3);font-size:11px}
+</style></head><body><div class="wrap">
+<header><div class="brand"><b>Infusion Coffee</b></div></header>
+<h1>Coffee on&lt;br&gt;University Street.</h1><p class="sub">Coffee and a place to sit on University Street — open today.</p>
+<div class="chips"><span class="chip open">● Open today · call ahead</span><span class="chip">University Street</span></div>
+<div class="cta"><a class="btn primary" href="https://wa.me/254971585562060">WhatsApp</a>
+<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=University St, Al Jerf 2">Directions</a></div>
+<section><h2>Menu</h2><p class="note">Sample menu — your items and prices go here.</p><div class="row"><div><div class="n">Espresso</div><div class="d">double, house blend</div></div><div class="p">12</div></div><div class="row"><div><div class="n">Cappuccino</div><div class="d">whole or oat milk</div></div><div class="p">18</div></div><div class="row"><div><div class="n">Flat white</div><div class="d">two shots</div></div><div class="p">20</div></div><div class="row"><div><div class="n">V60</div><div class="d">single origin, ask today</div></div><div class="p">24</div></div><div class="row"><div><div class="n">Croissant</div><div class="d">baked this morning</div></div><div class="p">16</div></div></section>
+<section><h2>Hours</h2><div class="hours"><span>Daily</span><span>call to confirm</span></div></section>
+<section><h2>Find us</h2><p style="margin:0;color:var(--ink2)">University St, Al Jerf 2 · +971 58 556 2060</p></section>
+<footer>© Infusion Coffee. Built by [you]. Map data © OpenStreetMap contributors.</footer>
+</div></body></html>
