@@ -1,10 +1,10 @@
 # Cafe UI Demos
 
-A collection of 22 standalone cafe UI demo pages built with HTML, CSS, and JavaScript. Each page demonstrates a complete cafe website layout — from the home page hero and menu to hours, about, and contact information.
+A collection of 19 standalone cafe UI demo pages built with HTML, CSS, and JavaScript. Each page demonstrates a complete cafe website layout — from the home page hero and menu to hours, about, and contact information.
 
 ## What it is
 
-A demo repository showcasing cafe-style web page designs. Each of the 22 pages is a self-contained HTML file that can be opened in a browser, featuring consistent visual design, typography, and layout patterns across all demos. The pages use CSS custom properties for theming and include interactive elements such as status indicators and WhatsApp contact buttons.
+A demo repository showcasing cafe-style web page designs. Each of the 19 pages is a self-contained HTML file that can be opened in a browser, featuring consistent visual design, typography, and layout patterns across all demos. The pages use CSS custom properties for theming and include interactive elements such as status indicators and WhatsApp contact buttons.
 
 ## Who it is for
 
@@ -34,12 +34,12 @@ The server will serve the repository at `http://localhost:3000` by default. Open
 
 ```
 cafe-demos-deploy/
-├── index.html                    # Overview page linking all 22 demos
+├── index.html                    # Overview page linking all 19 demos
 ├── assets/
 │   ├── fonts.css                 # Font face definitions (EB Garamond, DM Mono, etc.)
 │   ├── fonts/                    # WOFF2 font files
 │   └── photos/                   # Hero images for each cafe demo
-└── [22 cafe demo directories, each with]:
+└── [19 cafe demo directories, each with]:
     ├── index.html                # Page markup
     └── (assets referenced via ../assets/...)
 ```
